@@ -1,5 +1,16 @@
 [
   {
+    "title": "Entropy Minimization without Model Collapse: Mitigating Prediction Bias in Medical Imaging",
+    "image": "/images/thumbnail_entroy_paper.png",
+    "authors": "Tim Nielen, Sameer Ambekar, Johannes Kiechle, Daniel M. Lang* and Julia A. Schnabel*",
+    "year": 2026,
+    "journal": "NeurIPS",
+    "arxiv": "https://arxiv.org/abs/2606.02339",
+    "journalUrl": "https://openreview.net/forum?id=n0LfI4MJNe",
+    "webpage": "https://entropy-minimization-dsbr.github.io/",
+    "github": null
+  },
+  {
     "title": "Hierarchical Adaptive networks with Task vectors for Test-Time Adaptation",
     "image": "/images/thumbnail_hivec_paper.png",
     "authors": "Sameer Ambekar, Marta Hasny, Laura Alexandra Daza, Daniel M. Lang* and Julia A. Schnabel*",
